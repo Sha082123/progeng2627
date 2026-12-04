@@ -32,9 +32,9 @@ std::vector<int> find_words_from_string(std::string &letters,
 
                     std::vector<std::string> tmp;
 
-                    for (int i = 0; i < not_found.size(); i++) {
-                        if (not_found[i] != word_list[i]) {
-                            tmp.push_back(not_found[i]);
+                    for (int j = 0; j < not_found.size(); j++) {
+                        if (not_found[j] != word_list[i]) {
+                            tmp.push_back(not_found[j]);
                         }
                     }
                     not_found = tmp;
